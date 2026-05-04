@@ -43,11 +43,13 @@ for (let i = 0; i < tiriDaFare; i++) {
 
 }
 
+
+// I due giocatori
 console.log("Giocatore 1:" + punteggioG1);
 console.log("Giocatore 2:" + punteggioG2);
 
 
-
+// CONFRONTO 2 GIOCATORI + STRINGA D'USCITA
 
 
 if(punteggioG1 > punteggioG2) {
